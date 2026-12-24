@@ -102,6 +102,10 @@ body {
   color: var(--sds-text);
 }
 
+.project-card-prose p + p {
+  margin-top: var(--sds-space-2);
+}
+
 .project-card code {
   font-family: var(--sds-font-mono);
   font-size: 0.88em;
@@ -130,4 +134,98 @@ body {
   flex-wrap: wrap;
   align-items: center;
   gap: var(--sds-space-3);
+}
+
+/* ---- Blog Index & Post Navigation ---- */
+.blog-entry-item {
+  display: block;
+  padding: var(--sds-space-3) 0;
+}
+
+.blog-entry-item[hidden] {
+  display: none;
+}
+
+.blog-entry-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-space-2);
+}
+
+.blog-entry-title {
+  font-size: var(--sds-text-base);
+  font-weight: 600;
+}
+
+.blog-entry-summary {
+  margin: 0;
+  font-size: var(--sds-text-sm);
+  color: var(--sds-text-muted);
+  max-width: 65ch;
+}
+
+.tag-filter-btn {
+  appearance: none;
+  cursor: pointer;
+  font-family: var(--sds-font-mono);
+  font-size: var(--sds-text-xs);
+  line-height: 1.2;
+  padding: 0.25rem 0.55rem;
+  color: var(--sds-text);
+  background: var(--sds-surface-subtle);
+  border: var(--sds-border-width) solid var(--sds-border);
+  border-radius: var(--sds-radius);
+  transition:
+    background-color var(--sds-duration-fast) var(--sds-ease),
+    border-color var(--sds-duration-fast) var(--sds-ease),
+    color var(--sds-duration-fast) var(--sds-ease);
+}
+
+.tag-filter-btn:hover {
+  border-color: var(--sds-border-strong);
+}
+
+.tag-filter-btn[aria-pressed='true'] {
+  background: var(--sds-accent);
+  border-color: var(--sds-accent);
+  color: var(--sds-accent-fg);
+}
+
+.tag-filter-btn:focus-visible {
+  outline: var(--sds-focus-outline);
+  outline-offset: var(--sds-focus-offset);
+}
+
+.tag-badge-link {
+  text-decoration: none;
+  display: inline-flex;
+  border-radius: var(--sds-radius);
+}
+
+.post-pager {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--sds-space-3);
+}
+
+.post-pager-slot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-space-1);
+  padding: var(--sds-space-3);
+  background: var(--sds-surface);
+  border: var(--sds-border-width) solid var(--sds-border);
+  border-radius: var(--sds-radius);
+  box-shadow: var(--sds-shadow-panel);
+  font-family: var(--sds-font-mono);
+  font-size: var(--sds-text-sm);
+}
+
+.post-pager-slot:empty {
+  display: none;
+}
+
+.post-pager-slot--end {
+  text-align: right;
+  align-items: flex-end;
 }

@@ -1,0 +1,24 @@
+{
+  "globs": [
+    "content/**/*.md",
+    "README.md"
+  ],
+  "ignores": [
+    "node_modules/**",
+    "dist/**",
+    "old/**",
+    "drafts.md",
+    "resume-ts.md"
+  ],
+  "config": {
+    "default": true,
+    // Allow natural prose line lengths in blog posts & pages
+    "MD013": false,
+    // Only flag duplicate headings among direct siblings
+    "MD024": { "siblings_only": true },
+    // Allow occasional inline HTML (<kbd>, <details>, <figure>) in posts
+    "MD033": false,
+    // Frontmatter holds page/post titles, so bodies start with prose or ##
+    "MD041": false
+  }
+}

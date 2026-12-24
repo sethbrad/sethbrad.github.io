@@ -3,7 +3,6 @@ resume.pdf
 resume-ts.md
 drafts.md
 
-# misc
-.DS_Store
-*.pem
-.env*.local
+# dependencies & build output
+node_modules/
+dist/

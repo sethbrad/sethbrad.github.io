@@ -1,0 +1,22 @@
+{
+  "name": "sethbrad-github-io",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "description": "Personal portfolio and mini blog built with the Seth Design System (SDS).",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:drafts": "node scripts/build.mjs --drafts",
+    "lint": "pnpm run lint:md",
+    "lint:md": "markdownlint-cli2",
+    "lint:md:fix": "markdownlint-cli2 --fix",
+    "serve": "python -m http.server 8000 --directory dist"
+  },
+  "devDependencies": {
+    "gray-matter": "^4.0.3",
+    "markdownlint-cli2": "^0.25.0",
+    "marked": "^15.0.7",
+    "shiki": "^3.2.1"
+  }
+}
