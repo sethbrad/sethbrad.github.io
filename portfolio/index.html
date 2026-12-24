@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Seth Braddock</title>
+  <script>
+    try {
+      var t = localStorage.getItem('sds-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-sds-theme', t);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="./sds/sds.css" />
+  <link rel="stylesheet" href="./css/site.css" />
+  <script type="module" src="./sds/sds.js"></script>
+  <script type="module" src="./js/site.js"></script>
+</head>
+<body>
+  <div class="sds-container sds-container--narrow site-shell">
+    <sds-nav brand="seth.braddock" href="./index.html">
+      <a href="./index.html" aria-current="page">about</a>
+      <a href="./experience.html">experience</a>
+      <a href="./projects.html">projects</a>
+      <sds-button slot="actions" size="sm" id="theme-toggle">theme</sds-button>
+    </sds-nav>
+
+    <main class="site-main">
+      <sds-panel heading="about.md" meta="des moines, ia → chicago, il">
+        <div class="sds-stack">
+          <div>
+            <div class="sds-eyebrow">// intro</div>
+            <h1 style="margin-top: 0.25rem;">Seth Braddock</h1>
+          </div>
+
+          <div class="sds-prose">
+            <p>
+              I'm Seth — a Senior Software Developer with 4+ years of full-stack TypeScript,
+              React, Node.js, and PostgreSQL experience building and maintaining enterprise web
+              applications, CI/CD pipelines, and AWS event-driven systems in a consulting
+              environment.
+            </p>
+            <p style="margin-bottom: 0;">
+              Outside of day-to-day web engineering, I like tinkering with C/C++, Python,
+              embedded systems, and audio software. This site serves as a personal project log
+              and overview of what I've been building.
+            </p>
+          </div>
+
+          <div class="sds-row">
+            <sds-badge tone="accent">TypeScript</sds-badge>
+            <sds-badge>React</sds-badge>
+            <sds-badge>Node.js</sds-badge>
+            <sds-badge>PostgreSQL</sds-badge>
+            <sds-badge>AWS</sds-badge>
+            <sds-badge>Docker</sds-badge>
+            <sds-badge>C / C++</sds-badge>
+            <sds-badge>Python</sds-badge>
+          </div>
+
+          <hr class="sds-divider" style="margin: 0;" />
+
+          <div class="site-stat-grid">
+            <sds-stat label="role" value="Sr. Dev" delta="QCI · 4+ years"></sds-stat>
+            <sds-stat label="degree" value="B.S. CprE" delta="Iowa State · 2022"></sds-stat>
+            <sds-stat label="location" value="Des Moines" delta="relocating → Chicago"></sds-stat>
+          </div>
+        </div>
+      </sds-panel>
+
+      <sds-panel heading="background.txt" meta="outside work">
+        <div class="sds-stack" style="gap: var(--sds-space-3);">
+          <div class="sds-prose">
+            <p style="margin-bottom: 0;">
+              I grew up in the small town of Danville, Iowa. Outside of software, I have a love
+              of the outdoors and music, and I play guitar, bass, and drum set.
+            </p>
+          </div>
+
+          <hr class="sds-divider" style="margin: 0;" />
+
+          <div class="sds-row">
+            <sds-button variant="primary" href="./projects.html">browse projects</sds-button>
+            <sds-button href="./experience.html">career overview</sds-button>
+          </div>
+        </div>
+      </sds-panel>
+
+      <sds-panel heading="contact.index" meta="links">
+        <ul class="entry-list">
+          <li class="entry-item">
+            <span class="sds-mono">GitHub</span>
+            <a href="https://github.com/sethbrad" target="_blank" rel="noopener noreferrer">github.com/sethbrad</a>
+          </li>
+          <li class="entry-item">
+            <span class="sds-mono">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/seth-braddock099/" target="_blank" rel="noopener noreferrer">linkedin.com/in/seth-braddock099</a>
+          </li>
+        </ul>
+      </sds-panel>
+    </main>
+
+    <footer class="site-footer">
+      <span>Seth Braddock · built with SDS</span>
+      <div class="site-footer-links">
+        <a href="https://www.linkedin.com/in/seth-braddock099/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/sethbrad" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
