@@ -4,12 +4,12 @@ Personal portfolio, about page, and project log built with the **Seth Design Sys
 
 ## Structure
 
-- `portfolio/` — Active SDS site (`index.html`, `experience.html`, `projects.html`, shared styles/scripts, and bundled `sds/` assets).
+- `portfolio/` — Active SDS site (`index.html`, `experience.html`, `projects.html`, shared styles/scripts, and bundled `assets/sds/` files).
 - `old/` — Original 2022 static HTML + `98.css` site, archived for posterity.
 
 ## Local Preview
 
-Because `sds/sds.js` loads as an ES module, serve `portfolio/` over HTTP:
+Because `assets/sds/sds.js` loads as an ES module, serve `portfolio/` over HTTP:
 
 ```bash
 python -m http.server 8000 --directory portfolio
